@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/:path*",
-      "destination": `${import.meta.env.VITE_API_URL}/:path*`
+      "destination": "https://bloghub-xunu.onrender.com/:path*"
     }
   ]
 }
