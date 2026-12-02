@@ -1,0 +1,234 @@
+/* ================================
+   Blogs Container
+================================ */
+
+.blogs-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 25px;
+    min-height: 80vh;
+}
+
+/* ================================
+   Page Header
+================================ */
+
+.blogs-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.blogs-header h1 {
+    font-size: 36px;
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+
+.blogs-header p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* ================================
+   Blogs Information
+================================ */
+
+.blogs-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.blogs-info h2 {
+    font-size: 23px;
+    color: #1e293b;
+}
+
+.blogs-info span {
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* ================================
+   Blog Grid
+================================ */
+
+.blogs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* ================================
+   Blog Card
+================================ */
+
+.blog-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+}
+
+/* Blog Image */
+
+.blog-image {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+/* ================================
+   Blog Content
+================================ */
+
+.blog-card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* Category */
+
+.blog-category {
+    align-self: flex-start;
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+/* Title */
+
+.blog-card-content h2 {
+    font-size: 20px;
+    color: #1e293b;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+/* Description */
+
+.blog-card-content p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* Read More */
+
+.blog-read-more {
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: auto;
+}
+
+.blog-read-more:hover {
+    color: #1d4ed8;
+}
+
+/* ================================
+   Loading / Error
+================================ */
+
+.blog-message {
+    text-align: center;
+    padding: 60px 20px;
+    font-size: 16px;
+    color: #64748b;
+}
+
+.blog-error {
+    color: #dc2626;
+}
+
+/* ================================
+   Empty State
+================================ */
+
+.blogs-empty {
+    text-align: center;
+    padding: 65px 20px;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+}
+
+.blogs-empty h2 {
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.blogs-empty p {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.blogs-empty a {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ================================
+   Responsive Design
+================================ */
+
+@media (max-width: 900px) {
+    .blogs-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .blogs-container {
+        padding: 25px 15px;
+    }
+
+    .blogs-header h1 {
+        font-size: 29px;
+    }
+
+    .blogs-header p {
+        font-size: 14px;
+    }
+
+    .blogs-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .blogs-info h2 {
+        font-size: 20px;
+    }
+
+    .blog-image {
+        height: 200px;
+    }
+}

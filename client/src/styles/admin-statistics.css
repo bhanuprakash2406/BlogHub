@@ -1,0 +1,242 @@
+/* ================================
+   Admin Statistics
+================================ */
+
+.admin-statistics {
+    max-width: 1200px;
+    min-height: 80vh;
+    margin: 0 auto;
+    padding: 40px 25px;
+}
+
+/* ================================
+   Header
+================================ */
+
+.statistics-header {
+    margin-bottom: 35px;
+}
+
+.statistics-header h1 {
+    font-size: 30px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.statistics-header p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* ================================
+   Statistics Grid
+================================ */
+
+.statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* ================================
+   Statistics Card
+================================ */
+
+.statistics-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #ffffff;
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    transition: transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.statistics-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+/* Statistics Icon */
+
+.statistics-icon {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    font-size: 27px;
+}
+
+.statistics-icon.blue {
+    background: #dbeafe;
+}
+
+.statistics-icon.green {
+    background: #dcfce7;
+}
+
+.statistics-icon.purple {
+    background: #f3e8ff;
+}
+
+/* Statistics Values */
+
+.statistics-card h3 {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.statistics-card h2 {
+    font-size: 32px;
+    color: #1e293b;
+    font-weight: 700;
+}
+
+/* ================================
+   Recent Blogs Section
+================================ */
+
+.recent-blogs-section {
+    margin-top: 45px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+/* Recent Blogs Header */
+
+.recent-blogs-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.recent-blogs-header h2 {
+    font-size: 22px;
+    color: #1e293b;
+}
+
+.recent-blogs-header a {
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.recent-blogs-header a:hover {
+    color: #1d4ed8;
+}
+
+/* Recent Blog Item */
+
+.recent-blog-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.recent-blog-item:last-child {
+    border-bottom: none;
+}
+
+.recent-blog-info h3 {
+    color: #1e293b;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.recent-blog-info p {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.recent-blog-info span {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.recent-blog-item>a {
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.recent-blog-item>a:hover {
+    color: #1d4ed8;
+}
+
+/* Empty State */
+
+.no-recent-blogs {
+    text-align: center;
+    padding: 30px 10px;
+    color: #64748b;
+}
+
+/* Error */
+
+.statistics-error {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 14px;
+    border-radius: 7px;
+}
+
+/* ================================
+   Responsive Design
+================================ */
+
+@media (max-width: 850px) {
+    .statistics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .admin-statistics {
+        padding: 25px 15px;
+    }
+
+    .statistics-header h1 {
+        font-size: 25px;
+    }
+
+    .statistics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .statistics-card {
+        padding: 20px;
+    }
+
+    .recent-blogs-section {
+        padding: 18px;
+    }
+
+    .recent-blogs-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .recent-blog-item {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+}

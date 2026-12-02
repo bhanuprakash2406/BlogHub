@@ -1,0 +1,133 @@
+/* Success Message */
+.auth-success {
+    margin: 0;
+    padding: 10px;
+    border-radius: 6px;
+    background: #f0fdf4;
+    color: #15803d;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Auth Container */
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: #f4f6f9;
+}
+
+/* Auth Form */
+.auth-form {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Heading */
+.auth-form h2 {
+    margin: 0 0 10px;
+    text-align: center;
+    color: #1e293b;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Inputs */
+.auth-form input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    outline: none;
+    font-size: 15px;
+    color: #1f2937;
+    background: #ffffff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.auth-form input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.auth-form input::placeholder {
+    color: #9ca3af;
+}
+
+/* Login Button */
+.auth-form button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.auth-form button:hover:not(:disabled) {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+.auth-form button:disabled {
+    background: #93aee8;
+    cursor: not-allowed;
+}
+
+/* Error Message */
+.auth-error {
+    margin: 0;
+    padding: 10px;
+    border-radius: 6px;
+    background: #fef2f2;
+    color: #dc2626;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Register Link */
+.auth-form p {
+    margin: 0;
+    color: #64748b;
+    text-align: center;
+    font-size: 14px;
+}
+
+.auth-form a {
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-form a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .auth-form {
+        padding: 25px 20px;
+    }
+
+    .auth-form h2 {
+        font-size: 24px;
+    }
+
+    .auth-form input,
+    .auth-form button {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,45 @@
+.create-blog-container {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.create-blog-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background: white;
+    padding: 30px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.create-blog-form h2 {
+    margin-bottom: 10px;
+}
+
+.create-blog-form input,
+.create-blog-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font: inherit;
+}
+
+.create-blog-form textarea {
+    resize: vertical;
+}
+
+.create-blog-form button {
+    padding: 13px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.create-blog-error {
+    color: #dc2626;
+}

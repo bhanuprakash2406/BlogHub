@@ -1,0 +1,196 @@
+/* ================================
+   Admin Dashboard Container
+================================ */
+
+.admin-dashboard {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 25px;
+    min-height: 80vh;
+}
+
+/* ================================
+   Welcome Section
+================================ */
+
+.admin-welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 38px;
+    background: #eff6ff;
+    border-radius: 14px;
+    margin-bottom: 45px;
+}
+
+.admin-welcome-label {
+    display: inline-block;
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.admin-welcome h1 {
+    color: #1e293b;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.admin-welcome p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.admin-welcome-icon {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #dbeafe;
+    border-radius: 15px;
+    font-size: 35px;
+}
+
+/* ================================
+   Dashboard Heading
+================================ */
+
+.admin-dashboard-heading {
+    margin-bottom: 25px;
+}
+
+.admin-dashboard-heading h2 {
+    color: #1e293b;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.admin-dashboard-heading p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* ================================
+   Dashboard Grid
+================================ */
+
+.admin-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* ================================
+   Admin Card
+================================ */
+
+.admin-card {
+    display: flex;
+    flex-direction: column;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.admin-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+}
+
+/* Card Icon */
+
+.admin-card-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.admin-card-icon.blue {
+    background: #dbeafe;
+}
+
+.admin-card-icon.green {
+    background: #dcfce7;
+}
+
+.admin-card-icon.purple {
+    background: #f3e8ff;
+}
+
+.admin-card-icon.orange {
+    background: #ffedd5;
+}
+
+/* Card Content */
+
+.admin-card h3 {
+    color: #1e293b;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.admin-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* Card Link */
+
+.admin-card-link {
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: auto;
+}
+
+/* ================================
+   Responsive Design
+================================ */
+
+@media (max-width: 700px) {
+    .admin-dashboard {
+        padding: 25px 15px;
+    }
+
+    .admin-welcome {
+        padding: 25px 20px;
+    }
+
+    .admin-welcome h1 {
+        font-size: 23px;
+    }
+
+    .admin-welcome p {
+        font-size: 14px;
+    }
+
+    .admin-welcome-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 27px;
+    }
+
+    .admin-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-card {
+        padding: 23px;
+    }
+}
