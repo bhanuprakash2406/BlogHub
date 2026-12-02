@@ -1,8 +1,9 @@
+
 {
   "rewrites": [
     {
-      "source": "/:path*",
-      "destination": "https://bloghub-xunu.onrender.com/:path*"
+      "source": "/(.*)",
+      "destination": "/index.html"
     }
   ]
 }
