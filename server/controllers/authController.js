@@ -92,9 +92,9 @@ const login = async (req, res) => {
         );
         res.cookie("token", token, {
             httpOnly: true,
-            secure: false,
-            sameSite: "lax",
-            maxAge: 7 * 24 * 60 * 60 * 1000
+            secure: true,
+            sameSite: none,
+            maxAge: 24 * 60 * 60 * 1000
         });
 
         res.status(200).json({
@@ -119,8 +119,8 @@ const logout = async (req, res) => {
     try {
         res.clearCookie("token", {
             httpOnly: true,
-            secure: false,
-            sameSite: "lax"
+            secure: true,
+            sameSite: none
         });
 
         res.status(200).json({
@@ -277,8 +277,8 @@ const deleteUserProfile = async (req, res) => {
         // Clear login cookie
         res.clearCookie("token", {
             httpOnly: true,
-            secure: false,
-            sameSite: "lax"
+            secure: true,
+            sameSite: none
         });
 
         res.status(200).json({
