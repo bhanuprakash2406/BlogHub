@@ -21,8 +21,8 @@ app.use(cookieParser());
 // Static folder for images
 app.use("/uploads", express.static("uploads/blogs"));
 
-app.use("/auth", authRoutes);
-app.use("/blogs", blogRouter);
-app.use("/admin", adminRouter);
+app.use("/api/auth", authRoutes);
+app.use("/api/blogs", blogRouter);
+app.use("/api/admin", adminRouter);
 
 module.exports = app
